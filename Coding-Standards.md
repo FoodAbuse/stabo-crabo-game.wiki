@@ -1,3 +1,7 @@
+# COMMENT EVERYTHING
+As the above suggests, comment everything you write.
+Help each other out.
+
 # Variable / Function Privacy
 * Specify the privacy of all variables
   * `priavte bool exampleBool;`
