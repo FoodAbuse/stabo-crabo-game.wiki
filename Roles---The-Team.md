@@ -1,0 +1,36 @@
+# Roles
+Freya: Art Lead
+Gwyn: Design Lead
+Hugo: Tech Lead & Test Lead
+Zac: Producer
+
+# Main working areas
+## Concept art:
+1. Freya
+1. Gwyn / Hugo / Zac
+## Texturing
+1. Gwyn / Hugo / Freya
+1. Zac
+## UI
+1. Freya / Hugo / Zac
+1. Gwyn
+## Coding
+1. Zac
+1. Hugo
+1. Gwyn
+1. Freya
+## 3D Animation
+1. Gwyn
+1. Freya / Hugo / Zac
+## 3D environment design
+1. Hugo
+1. Freya / Gwyn / Zac
+## 3D Prop design
+1. Freya / Gwyn / Hugo / Zac
+## 3D Character design
+1. Gwyn / Hugo
+1. Freya / Zac
+## Character Rigging
+1. Gwyn
+1. Hugo
+1. Freya / Zac
