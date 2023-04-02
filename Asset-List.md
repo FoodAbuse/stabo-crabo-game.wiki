@@ -2,9 +2,10 @@
 * Crab (etc)
 * * Knife
 * NPC (Human Person)
-* Cafe building
+* Cafe interiors
 * * Circular tables
 * * Basic cutlery (knife, fork, plate, cup)
+* * Wooden plank textures
 * Trees (will link to tree aesthetic)
 
 # Things You Find On A Beach
@@ -22,6 +23,8 @@ Listed in order of importance. Does not include main assets as listed above.
 
 # Large / Environment Assets
 * Restaurant / Beachfront Cafe
+* Enclosed sandy beach area
+* Small grassy area
 
 # NPC animations
 * Priority
