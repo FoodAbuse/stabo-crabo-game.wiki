@@ -29,7 +29,7 @@ Listed in order of importance. Does not include main assets as listed above.
 # NPC animations
 * Priority
 * * Idle Standing
-* * Walking forwards (NPCs will probably always turn to the direction they are walking, so sideways steps are not necessaryy)
+* * Walking forwards (NPCs will probably always turn to the direction they are walking, so sideways steps are not necessary)
 * * Idle Sitting
 * * Transition Sitting to standing
 * * Transition standing to sitting
