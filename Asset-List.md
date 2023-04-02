@@ -15,6 +15,7 @@ Listed in order of importance. Does not include main assets as listed above.
 * Beach chairs
 * Beach ball
 * Cool shells
+* Gulls (animations included)
 * Various rocks
 * Volleyball net
 * Flags
