@@ -1,7 +1,7 @@
 # Roles
 Freya: Art Lead<br>
-Gwyn: Design Lead
-Hugo: Tech Lead & Test Lead
+Gwyn: Design Lead<br>
+Hugo: Tech Lead & Test Lead<br>
 Zac: Producer
 
 # Main working areas
