@@ -4,8 +4,7 @@
 * NPC (Human Person)
 
 # Things You Find On A Beach
-* Beachball
-etc
+Listed in order of importance. Does not include main assets as listed above.
 
 # Large / Environment Assets
 * Restaurant / Beachfront Cafe
