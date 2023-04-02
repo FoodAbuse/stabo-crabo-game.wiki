@@ -2,9 +2,23 @@
 * Crab (etc)
 * * Knife
 * NPC (Human Person)
+* Cafe building
+* * Circular tables
+* * Basic cutlery (knife, fork, plate, cup)
+* Trees (will link to tree aesthetic)
 
 # Things You Find On A Beach
 Listed in order of importance. Does not include main assets as listed above.
+* Umbrellas
+* Towels
+* Beach chairs
+* Beach ball
+* Cool shells
+* Various rocks
+* Volleyball net
+* Flags
+* Sandcastles
+* Inflatable bird
 
 # Large / Environment Assets
 * Restaurant / Beachfront Cafe
