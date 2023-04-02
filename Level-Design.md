@@ -15,4 +15,5 @@
 * Return to the ocean
 
 # First Puzzle Layout
-![puzzle plan](https://user-images.githubusercontent.com/62137922/229338780-27bfe405-2e0a-44c8-9366-e348b9498c73.png)
+![puzzle plan](https://user-images.githubusercontent.com/62137922/229338843-1fd016b6-3b80-42b5-9ed5-7bc049b871f2.png)
+
