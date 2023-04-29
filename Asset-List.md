@@ -26,6 +26,7 @@ Listed in order of importance. Does not include main assets as listed above.
 * Restaurant / Beachfront Cafe
 * Enclosed sandy beach area
 * Small grassy area
+* Ice-cream truck
 
 # NPC animations
 * Priority
