@@ -12,4 +12,4 @@ Single player. WASD + Mouse controls.
 ## Game Engine
 Unity
 ## Tweet
-Stabbo Crabbo is a 3D action-puzzle game where you: a crab assasing, need to creatively eliminate your mark and retreat to safety.
+Stabbo Crabbo is a 3D action-puzzle game where you: a crab assassin, need to creatively eliminate your mark and retreat to safety.
