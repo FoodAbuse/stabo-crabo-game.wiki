@@ -17,3 +17,12 @@
 # First Puzzle Layout
 ![puzzle plan](https://user-images.githubusercontent.com/62137922/229338843-1fd016b6-3b80-42b5-9ed5-7bc049b871f2.png)
 
+# Puzzle Update
+* Start with knife already in-hand
+* Notice restaurant / cafe, see that it is blocked and that a tie is needed for entry
+* * Find sleeping man with tie, steal it to enter
+* Notice Child on seesaw, man holding esky nearby
+* * Stab man = drop esky = child falls off = seesaw breaks
+* Drag seesaw plank to restaurant
+* * It is placed as a ramp to the table to reach the target
+
