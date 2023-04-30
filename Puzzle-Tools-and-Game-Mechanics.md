@@ -7,6 +7,7 @@ There is a puzzle prefab in the Unity project that can be used to manage cause a
    * Outputs include creating objects, setting NPC destinations, and starting animations
    * It can also be used to destroy objects
 * You can drag different objects in to determine things such as which object it is looking for or creating. The variable names should be self explanitory
+* FYI The Call Method output will call the inputted function name on the gameobject that is put into the TargetPoint variable.
 
 ## How to make a level
 There are complicated nuances involved with setting up navmesh etc when creating a new level, but to create a simple level with puzzles and targets do the following:
