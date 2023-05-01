@@ -1,7 +1,7 @@
 # Main assets
 * Crab (etc)
 * * Knife
-* NPC (Human Person)
+* [NPC](https://github.com/FoodAbuse/stabo-crabo-game/wiki/Aesthetics#concept-art) (Human Person)
 * Cafe interiors
 * * Circular tables
 * * Basic cutlery (knife, fork, plate, cup)
@@ -23,10 +23,10 @@ Listed in order of importance. Does not include main assets as listed above.
 * Inflatable bird
 
 # Large / Environment Assets
-* Restaurant / Beachfront Cafe
+* [Restaurant / Beachfront cafe](https://github.com/FoodAbuse/stabo-crabo-game/wiki/Aesthetics#concept-art)
 * Enclosed sandy beach area
 * Small grassy area
-* Ice-cream truck
+* [Ice cream truck](https://github.com/FoodAbuse/stabo-crabo-game/wiki/Aesthetics#concept-art)
 
 # NPC animations
 Priority
