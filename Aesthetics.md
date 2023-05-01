@@ -1,5 +1,12 @@
 # Moodboard
-[insert moodboard here]
+![moodboard](https://user-images.githubusercontent.com/127802000/235395217-edfcb38c-8837-44b1-9696-74817484e2b0.png)
 
 # Guidelines
-This will have guidelines for creating various assets, specifically ones that will be created en masse or by multiple people (eg trees, rocks, people) so it stays consistent. Include concept art.
+ 
+The overall aesthetic for the game is bright colours and simple silhouettes. 
+
+
+Modelling Standards
+
+ - One unit = one metre 
+
