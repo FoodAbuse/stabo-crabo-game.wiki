@@ -23,7 +23,8 @@ Hopefully this method continues to work.
 
 # Animation Standards
 * 24 frames per second
-![* Handles on ankles and wrists have an IK/FK switch if needed - this has some known bugs with the right foot of NPCs that I (Gwyn) will attempt to fix in v2 of the human rig. For now, when it comes to the right foot specifically, you may have to select the foot bone specifically and keyframe that in place to avoid useless spinning.](https://images.squidge.org/images/2023/05/01/Screenshot-2023-05-01-194520060e6079e90373a5.png)
+* Handles on ankles and wrists have an IK/FK switch if needed - this has some known bugs with the right foot of NPCs that I (Gwyn) will attempt to fix in v2 of the human rig. For now, when it comes to the right foot specifically, you may have to select the foot bone specifically and keyframe that in place to avoid useless spinning.
+![](https://images.squidge.org/images/2023/05/01/Screenshot-2023-05-01-194520060e6079e90373a5.png)
 * Feet have an extra joint for toes, hands do not have fingers. Use hand motions to simulate grabbing.
 * The crab model only has IK legs as they generally move too fast to be seen. When animating movement, be sure to slow the legs down from what is realistic in order to properly read.
 * Move the collarbone joints in conjunction with the shoulders to avoid overly deforming the model. Likewise, you may have to rotate both upper and lower arms depending on the pose.
