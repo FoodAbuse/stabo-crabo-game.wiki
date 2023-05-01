@@ -20,3 +20,11 @@ Hopefully this method continues to work.
 1. For more animations, import their FBXs, then duplicate the animation subfile, and drag it in to the aninmator window.
 1. To clean up, you can now delete all the extra FBXs that the successive animations came from. They are no longer needed.
    * Don't delete the FBX file you are using as you base.
+
+# Animation Standards
+* 24 frames per second
+* Handles on ankles and wrists have an IK/FK switch if needed - this has some known bugs with the right foot of NPCs that I (Gwyn) will attempt to fix in v2 of the human rig. For now, when it comes to the right foot specifically, you may have to select the foot bone specifically and keyframe that in place to avoid useless spinning.
+![](https://discord.com/channels/875002882888433664/1020948043320799252/1102561497965670511)
+* Feet have an extra joint for toes, hands do not have fingers. Use hand motions to simulate grabbing.
+* The crab model only has IK legs as they generally move too fast to be seen. When animating movement, be sure to slow the legs down from what is realistic in order to properly read.
+* Move the collarbone joints in conjunction with the shoulders to avoid overly deforming the model. Likewise, you may have to rotate both upper and lower arms depending on the pose.
