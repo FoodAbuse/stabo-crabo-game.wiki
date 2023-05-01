@@ -4,8 +4,12 @@
 # Guidelines
  
 The overall aesthetic for the game is bright colours and simple silhouettes. Simplicity is king!
+Colours are dictated by colour palette below and all concept art has a line weight of 4 px. Every asset needs the shadow included as the game will be unlit. (Shadow shades included in colour palette)
+
+![StaboCrabo_colours](https://user-images.githubusercontent.com/127802000/235424183-20855e67-d0d9-4f33-9295-d03f0dd1915b.png)
 
 # Concept Art
+
 
 Character Concepts
 
