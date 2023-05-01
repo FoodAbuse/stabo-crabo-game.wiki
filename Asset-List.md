@@ -29,20 +29,22 @@ Listed in order of importance. Does not include main assets as listed above.
 * Ice-cream truck
 
 # NPC animations
-* Priority
+Priority
 * * Idle Standing
 * * Walking forwards (NPCs will probably always turn to the direction they are walking, so sideways steps are not necessary)
 * * Idle Sitting
-* No longer priority
+* * Hurt anim/pose
+* * Idle lying down
+No longer priority
 * * Transition Sitting to standing
 * * Transition standing to sitting
 * * Running
 * * Pick up object (would this need to involve IK?)
-* Nice to have
+Nice to have
 * * Sad emote
 * * Confused emote
 * * Happy emote
-* * Angry enmote
+* * Angry emote
 * * Surprised emote
 * * Pushing crab away (without this, crab can just be bounced backwards with no accompanying animation)
 * * Differentiate chasing crab who has stolen item from running away from crab with knife (different running animatinos)
