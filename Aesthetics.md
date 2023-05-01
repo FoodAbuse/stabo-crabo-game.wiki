@@ -8,7 +8,7 @@ Colours are dictated by colour palette below and all concept art has a line weig
 
 ![StaboCrabo_colours](https://user-images.githubusercontent.com/127802000/235424183-20855e67-d0d9-4f33-9295-d03f0dd1915b.png)
 
-#3D Asset Guidelines
+# 3D Asset Guidelines
 The style of the game will be low poly, but distinguishable. For 3D assets, 1 unit = 1 meter and can be close to their real life counter parts. The crab must be larger than what is realistic for it to be distinct.
 
 # Concept Art
