@@ -6,7 +6,7 @@
 * * Circular tables
 * * Basic cutlery (knife, fork, plate, cup)
 * * Wooden plank textures
-* Trees (will link to tree aesthetic)
+* [Palm Trees (as described in concept art)](https://github.com/FoodAbuse/stabo-crabo-game/wiki/Aesthetics#concept-art)
 
 # Things You Find On A Beach
 Listed in order of importance. Does not include main assets as listed above.
