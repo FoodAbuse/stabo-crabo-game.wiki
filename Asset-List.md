@@ -33,6 +33,7 @@ Listed in order of importance. Does not include main assets as listed above.
 * * Idle Standing
 * * Walking forwards (NPCs will probably always turn to the direction they are walking, so sideways steps are not necessary)
 * * Idle Sitting
+* No longer priority
 * * Transition Sitting to standing
 * * Transition standing to sitting
 * * Running
