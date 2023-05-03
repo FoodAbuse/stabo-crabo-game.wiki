@@ -1,6 +1,10 @@
 # 3D Design standards
-* polycount
-* guidelines to be set by art lead
-* number of frames (animation)
-* Dimensions of area + crab??
 
+The game is a low poly style game, and the 3D modelling needs to reflect that. The following guidelines are set to achieve the aesthetic set in the Aesthetic Outline.
+
+# Polycount
+For detailed assets, a poly count of 5000 is standard with a stretch threshold of +/- 1000.
+For simple assets, a poly count of 1000 is standard, with a  stretch threshold of +/- 1000.
+
+# Scale
+For all models, we will work within the scale of 1 unit = 1 metre, and assets are produced with similar dimensions to their real life counter-parts
