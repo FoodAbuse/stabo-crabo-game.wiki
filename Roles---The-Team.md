@@ -5,6 +5,7 @@ Hugo: Tech Lead & Test Lead<br>
 Zac: Producer
 
 # Main working areas
+The below rankings are based one a combination of how comfortable team members are in that skill, and also the level that they want to work in that area.
 ## Concept art:
 1. Freya
 1. Gwyn / Hugo / Zac
