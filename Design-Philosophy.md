@@ -29,6 +29,8 @@ Moments of tension and chaos are short and sweet, rather than prolonged and anxi
 # Win/Loss conditions
 The game is separated into 'levels' which begin and end decisively. Each level starts and ends at determined locations (i.e. the ocean, and the ocean). A level is 'won' when the target(s) are eliminated, and the player character is at the determined end location.
 
+The game is designed to not be losable 
+
 # Core Mechanics
 The game is centred on 3rd person character movement in a 3D environment, with the player having access to two types interactions; **Grab** and **Stab**.
 
