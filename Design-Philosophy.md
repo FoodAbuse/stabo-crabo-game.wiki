@@ -6,7 +6,21 @@
     
 
 # Personas
-asdf
+**Decklan**
+* **Age** : _14_
+* **Motivations** : _Enjoys squeezing gaming in whenever he can around his school hours_
+* **Quotes** : _"I just wanna mess around!"_
+* **Likes** : _Goat Sim, Untitled Goose Game_
+* **Dislikes** : _Cuphead (due to difficulty)_
+
+
+**Jessica**
+* **Age** : _23_
+* **Motivations** : _Plays games to unwind, loves a good puzzle_
+* **Quotes** : _"I like me a good brain teaser!"_
+* **Likes** : _Celeste, Animal Crossing_
+* **Dislikes** : _Doom_
+
 
 # Theme
 Stabo Crabo aims to appeal to light humour and a little chaos. The visual style of the game is simple and bright, with a relaxed, casual atmosphere.
