@@ -7,19 +7,19 @@
 
 # Personas
 **Decklan**
-* **Age** : _14_
-* **Motivations** : _Enjoys squeezing gaming in whenever he can around his school hours_
+* **Age** : 14
+* **Motivations** : Enjoys squeezing gaming in whenever he can around his school hours
 * **Quotes** : _"I just wanna mess around!"_
-* **Likes** : _Goat Sim, Untitled Goose Game_
-* **Dislikes** : _Cuphead (due to difficulty)_
+* **Likes** : Goat Sim, Untitled Goose Game
+* **Dislikes** : Cuphead (_due to difficulty_)
 
 
 **Jessica**
-* **Age** : _23_
-* **Motivations** : _Plays games to unwind, loves a good puzzle_
+* **Age** : 23
+* **Motivations** : Plays games to unwind, loves a good puzzle
 * **Quotes** : _"I like me a good brain teaser!"_
-* **Likes** : _Celeste, Animal Crossing_
-* **Dislikes** : _Doom_
+* **Likes** : Celeste, Animal Crossing
+* **Dislikes** : Doom
 
 
 # Theme
