@@ -20,7 +20,7 @@ Character Concepts
 Environment Concepts
 
 ![restaurantconcept_1](https://user-images.githubusercontent.com/127802000/235423793-3943c827-f2c6-4921-bbc3-9fc3f262d0eb.png)
-[restaurant_2 (by gwyn)](https://i.ibb.co/bgHTTd6/building-concept2.png)
+![](https://i.ibb.co/bgHTTd6/building-concept2.png)
 
 Asset Concepts
 
