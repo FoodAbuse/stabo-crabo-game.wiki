@@ -10,7 +10,7 @@ There is a puzzle prefab in the Unity project that can be used to manage cause a
 * FYI The Call Method output will call the inputted function name on the gameobject that is put into the TargetPoint variable.
 
 ## How to make a level
-There are complicated nuances involved with setting up navmesh etc when creating a new level, but to create a simple level with puzzles and targets do the following:
+Set up navmesh in order to control NPC movements, but to create a simple level with puzzles and targets do the following:
 1. Place NPC targets in the final locations and make sure they are children of the NPC-Targets object.
 1. Place Puzzle objects and set their parameters to manage your puzzles.
 1. The game manager should handle the rest
@@ -30,7 +30,7 @@ When left click is released, the object returns to having its previous parent.
 
 ## Stabbing
 Stabbing works the same as grabbing, with a different colliderCollection on the right claw.
-When the palyer right clicks, the knife-claw will move towards the target, and will activate their 'Stabbed()' function.
+When the player right clicks, the knife-claw will move towards the target, and will activate their 'Stabbed()' function.
 Currently NPCs are the only thing with that function, and it kills them if they have the 'killable' tag.
 
 ## Eliminating Targets
