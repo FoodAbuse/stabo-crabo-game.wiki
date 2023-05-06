@@ -15,9 +15,8 @@ Our goals for the playtest are to not only gauge an audience reaction to our gam
 
 **Playtest Approach**
 
-The playtests will be run with two active members of the dev team and a playtester, with one of the team assisting the tester while the other records relevant observational data. The test will run for the duration of the full gameplay loop, followed shortly after by the tester filling out our test questionnaire for feedback
+The playtests will be run with two active members of the dev team and a playtester, with one of the team assisting the tester while the other records relevant observational data. The test will run for the duration of the full gameplay loop or 15 minutes (whichever comes first), followed shortly after by the tester filling out our test questionnaire for feedback
 
 ***
 
-**Questionnaire Questions**
-* To be updated as questions are finalized
+
