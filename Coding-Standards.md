@@ -5,7 +5,7 @@ Help each other out.
 # Variable / Function Privacy
 * Specify the privacy of all variables
   * `private bool exampleBool;`
-* Only specify function pricy when necessary for function
+* Only specify function privacy when necessary for function
   * So private voids can just be written as `void ExampleFunction()`
   * They do not have to be specified as `private void ExampleFunction()`
 
@@ -28,14 +28,14 @@ Follow the below example
 
 ![image](https://user-images.githubusercontent.com/127712819/227877031-40080c1c-8e1e-48c5-ae40-f809b8c390a7.png)
 
-# Unity Design Philoophy
+# Unity Design Philosophy
 There are a number of managers in the scenes.
 * UI manager - singleton
-* * Manages menues and HUD
+* * Manages menus and HUD
 * Application manager - singleton
 * * Manages save/load, and quitting
 * Level Loader - singleton
-* * loads scenese and manages transitions to and from them
+* * loads scenes and manages transitions to and from them
 * Game Manager - singleton STATIC
 * * manages achievement tracking
 * * level timing
