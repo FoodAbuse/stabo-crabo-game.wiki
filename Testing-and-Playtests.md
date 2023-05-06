@@ -4,7 +4,7 @@ Our goals for the playtest are to not only gauge an audience reaction to our gam
 
 ***
 **General Goals**
-* Is the game fun? - Testing is the best way to reveal the cold hard truth in terms of audience fun experienced from your gameplay, and any feedback we can get in this area would be beneficial to us elevating our game to a higher standard.
+* Is the game fun? - _Testing is the best way to reveal the cold hard truth in terms of audience fun experienced from your gameplay, and any feedback we can get in this area would be beneficial to us elevating our game to a higher standard._
 
 * Are the puzzles self explanatory? - _Do we need to hold the player's hand through this experience or is our level design intuitive enough? Ideally we would like to make the game a loose experience without the need of keeping the game on rails but testing should reveal how relevant player instructions and hints are_
 
