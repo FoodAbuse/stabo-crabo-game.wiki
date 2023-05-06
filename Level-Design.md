@@ -1,12 +1,12 @@
 # Original Concept of Level flow
 * Start the level in the ocean
-* Move onto the beach, and explore around ot find your target
-* There are obsticles in your way
+* Move onto the beach, and explore around to find your target
+* There are obstacles in your way
 * * You cannot physically access the area your target is in
 * * Your target is alert, and will push you back if you approach
 * * Other NPCs are alert
 * * Your target's head is not within stabbing range
-* Overcome the obsticles by solving puzzles
+* Overcome the obstacles by solving puzzles
 * * Puzzles require stabbing certain things
 * * Puzzles require moving objects from one place to another
 * * Puzzles require stealing objects
@@ -25,4 +25,5 @@
 * * Stab man = drop esky = child falls off = seesaw breaks
 * Drag seesaw plank to restaurant
 * * It is placed as a ramp to the table to reach the target
+* No longer need to worry about including the waiter
 
