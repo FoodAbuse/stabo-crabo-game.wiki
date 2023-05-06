@@ -4,7 +4,7 @@ Help each other out.
 
 # Variable / Function Privacy
 * Specify the privacy of all variables
-  * `priavte bool exampleBool;`
+  * `private bool exampleBool;`
 * Only specify function pricy when necessary for function
   * So private voids can just be written as `void ExampleFunction()`
   * They do not have to be specified as `private void ExampleFunction()`
