@@ -37,4 +37,4 @@ The game is centred on 3rd person character movement in a 3D environment, with t
 **Grab** can be used to drag around heavy objects or pick up and potentially steal smaller objects from NPCs, whereas **Stab** is used to eliminate your target and can also be used to break, cut or poke objects.
 
 More nuanced combinations can be extrapolated from these core abilities:
-You can grab an object from an NPC and then navigate the 3D environment to lure them to a place where they trip and fall, allowing you to stab them.
+You might be able to grab an object from an NPC and then navigate the 3D environment to lure them to a place where they trip and fall, allowing you to stab them.
