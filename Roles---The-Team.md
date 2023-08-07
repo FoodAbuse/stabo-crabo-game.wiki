@@ -1,8 +1,16 @@
 # Roles
+**_S1_**<br>
 Freya: Art Lead<br>
 Gwyn: Design Lead<br>
 Hugo: Tech Lead & Test Lead<br>
 Zac: Producer
+
+**_S2_**<br>
+Freya: Marketing Lead<br>
+Gwyn: Design and Tech Lead<br>
+Hugo: Art & Test Lead<br>
+Zac: Producer
+
 
 # Main working areas
 The below rankings are based one a combination of how comfortable team members are in that skill, and also the level that they want to work in that area.
