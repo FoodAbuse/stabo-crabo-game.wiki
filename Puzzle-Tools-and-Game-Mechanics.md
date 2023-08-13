@@ -4,7 +4,7 @@ This is a prefab that can be placed in the unity scene to create cause and effec
 Control the scenario by picking one trigger parameter, and then creating output events.
 All of the input triggers require the puzzle object to have a collider component.
 
-![image](https://github.com/FoodAbuse/stabo-crabo-game/assets/127712819/2e63ea97-f060-47ae-8e89-5191abd8dee5)
+![image](https://github.com/FoodAbuse/stabo-crabo-game/assets/127712819/76e846a5-9798-4432-ae92-7562002bc68f)
 
 ### Red: The trigger.
 * **On Start** will trigger as soon as the puzzle object is created. - use it for things that should occur as soon as the level is loaded.
@@ -23,6 +23,12 @@ The 'Set Zone' function is also called to change his destination area to be a ne
 ### Green: Destroy Objects.
 This is simply a list of objects that will be destroyed after the outputs are executed.
 It is recommended to include the puzzle object in its own destroy list, so that it removes iteself and cannot trigger additional times.
+### Destroy Trigger
+If this is selected, whatever object triggered the event by entering the collider will also be destroyed. (used for the plank that becomes the ramp)
+
+### Purple: Spawn Props.
+Anything in this list will be instantiated at this game object's position and rotation.
+Important to put PREFABS into these slots.
 
 ### Yellow: Collider
 This is just the collider that will be used in determining input triggers. In other puzzle objects, capsule colliders have been used. There should be no difference, just make sure the collider is a trigger.
@@ -84,11 +90,12 @@ The 'Obstruction Mask' is obujects that block line of sight (in most cases stick
 ### Stabbing
 NPCs are triggered with their 'Stabbed' function when stabbed by the player.
 Currently, this causes them to enter a 'hurt' animation, or die if they are 'killable'.
-In future a 'fleeing' state my be induced here.
+After the hurt animation finishes, if the NPC's 'FleeTime' is above 0, they will run from the player for that duration.
+This causes issues with any NPC that has their navmesh agent disablled, so make sure to set Flee Time to 0 on those NPCs, or disable 'can be stabbed'.
 
 ## Behaviours
 To assign behaviours using the 'set behaviour' function, refer to the index numbers, not the behaviour name.
-Idle = 100, Romaing = 200, Sleeping = 300, Defending = 400, Fuarding = 500, Dead = 900
+Idle = 100, Romaing = 200, Sleeping = 300, Defending = 400, Guarding = 500, Dead = 900
 ### Idle
 The NPC will take no action without provocation. They will stand by default, but can be made to sit or lie down. They will make idle animations, react to the crab and being stabbed etc, but until their behaviour is changed they will stay in the same spot.
 They will move if they see a target (out of position object etc) that is eligible for chasing. So be cautious about putting targets on an NPC that is sitting or lying, as currently we have not implemented the ability for NPCs to transition between those states.
@@ -126,7 +133,7 @@ Like mentioned above, generally, behaviours dictate states, and we don't set the
 * **Standing, Sitting, Lying** are all states of idle animation.
 * **Walking** means the NPC is moving to a navmesh destination
 * **Chasing** should have a different animation to walking, and is continually setting a navmesh destination at the location of a FOV target
-* **Fleeing** is not yet implemented, but would just be setting a navmesh destination away from the object of terror (player or corpse), and then disabling other triggers for a small duration, to give them time to run without being interrupted
+* **Fleeing** the NPC is running away from something, they will set their desitnation away from it for a duration
 * **Ragdoll** is here as a state in case we decide to implement the ability for NPCs to ragdoll, and then get back up without being dead
 * **Pickup** Means the NPC is currently picking something up - it does not trigger the animation, but prevents other triggers being called while they are in the middle of this action
 * **Returning object** - the NPC is walking, carrying an object to its preferred position
