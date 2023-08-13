@@ -13,6 +13,7 @@ All of the input triggers require the puzzle object to have a collider component
 * **Not Held Object** will trigger if the object is specifically not held by the player. (can be held by NPCs)
 * **Any object** will trigger if any of the 'look for objects' objects enter the collider.
 * **All objects** will store an object if it matches the 'look for objects' list when it enters. Then it will check if all the objects are now stored, and if they are all there, it will trigger. If an object leaves the collider, it will no longer be stored.
+* **Timed** will trigger on a timed interval, using the 'timer base' and 'timer variance' parameters. Variance of 0 will trigger on exactly the base time.
 
 ### Blue: The outputs.
 Outputs function as events, similar to the button 'on click' event in the UI systems.
