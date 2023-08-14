@@ -18,7 +18,7 @@ Instagram is primarily going to be used to create potential excitement and a cul
 * The tone of posts on Instagram can be much more casual. The more chaos the better. Memes and nonsense are encouraged! 
 
 
-#Youtube
+# Youtube
 
 Youtube should have all our development videos that can be embedded into the Itch.io pages
  
