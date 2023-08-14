@@ -21,5 +21,4 @@ Instagram is primarily going to be used to create potential excitement and a cul
 #Youtube
 
 Youtube should have all our development videos that can be embedded into the Itch.io pages
-* Password = Stabocrabo23
  
