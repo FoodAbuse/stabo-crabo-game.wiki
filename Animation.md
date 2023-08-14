@@ -23,6 +23,7 @@ Hopefully this method continues to work.
 
 # Animation Standards
 * 24 frames per second.
+* title npc animations as such: "npc[Body][Animation]"
 * The crab model only has IK legs as they generally move too fast to be seen. When animating movement, be sure to slow the legs down from what is realistic in order to properly read.
 ![anim ctr](https://github.com/FoodAbuse/stabo-crabo-game/assets/62137922/bfd80de9-08ef-4404-be02-3b821a2c843a)
 * IK/FK ctrls are placed near each limb, and one for the spine as well, which should be avoided in general animation.
