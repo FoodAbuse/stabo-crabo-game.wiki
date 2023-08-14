@@ -16,4 +16,10 @@ Instagram is primarily going to be used to create potential excitement and a cul
 * To create a post, press the plus sign at the bottom of the page and choose a picture or video that you would like to post
 * NOTE: To help reach a larger audience, hashtags will need to be used. Popular ones that are in theme with our purpose are #indiegame #gamedev #animation #3dmodeling #crab etc. Other hashtags can be used but they need to be relevant to game development and the theme of the game.
 * The tone of posts on Instagram can be much more casual. The more chaos the better. Memes and nonsense are encouraged! 
+
+
+#Youtube
+
+Youtube should have all our development videos that can be embedded into the Itch.io pages
+* Password = Stabocrabo23
  
