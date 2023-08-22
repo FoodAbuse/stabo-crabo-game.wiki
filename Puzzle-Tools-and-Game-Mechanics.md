@@ -14,6 +14,7 @@ All of the input triggers require the puzzle object to have a collider component
 * **Any object** will trigger if any of the 'look for objects' objects enter the collider.
 * **All objects** will store an object if it matches the 'look for objects' list when it enters. Then it will check if all the objects are now stored, and if they are all there, it will trigger. If an object leaves the collider, it will no longer be stored.
 * **Timed** will trigger on a timed interval, using the 'timer base' and 'timer variance' parameters. Variance of 0 will trigger on exactly the base time.
+* **On Stab** is a bit different. Put the puzzle controller script on an interactable object. The Outcome() will trigger when that object is stabbed. This is repeatable when stabbed multiple times, so be careful. This is used on the NPC target to 'achieve' certain hints. The NPC dies so 'canbestabbed' turns off which prevents the repeated activations.
 
 ### Blue: The outputs.
 Outputs function as events, similar to the button 'on click' event in the UI systems.
