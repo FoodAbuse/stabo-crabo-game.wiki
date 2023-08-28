@@ -8,7 +8,10 @@ This is the process that I (Zac) used to successfully get the NPC animations int
    * Export as FBX
    * Make sure animation is ticked
    * tick 'bake animation', and enter the appropriate range of frames.
-Hopefully this method continues to work.
+   * make sure these options are checked:
+      * ![image](https://github.com/FoodAbuse/stabo-crabo-game/assets/127712819/8755c631-fe01-4037-823f-373f9bddb8a4)
+* This works without having to import references.
+It also works regardless of whether you use the old model reference or the unwrapped reference.
 
 # Importing Animations into Unity from FBX
 1. Use an animated FBX as the base geometry for the model
