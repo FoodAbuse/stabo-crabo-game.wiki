@@ -32,6 +32,8 @@ If this is selected, whatever object triggered the event by entering the collide
 Anything in this list will be instantiated at this game object's position and rotation.
 Important to put PREFABS into these slots.
 
+There is now a 'spawn velocity' parameter, (not shown in the current image) that will give the spawned items force in the z+ direction of the puzzle object's transform.
+
 ### Yellow: Collider
 This is just the collider that will be used in determining input triggers. In other puzzle objects, capsule colliders have been used. There should be no difference, just make sure the collider is a trigger.
 
