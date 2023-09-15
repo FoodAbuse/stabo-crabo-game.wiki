@@ -104,6 +104,8 @@ Idle = 100, Romaing = 200, Sleeping = 300, Defending = 400, Guarding = 500, Dead
 The NPC will take no action without provocation. They will stand by default, but can be made to sit or lie down. They will make idle animations, react to the crab and being stabbed etc, but until their behaviour is changed they will stay in the same spot.
 They will move if they see a target (out of position object etc) that is eligible for chasing. So be cautious about putting targets on an NPC that is sitting or lying, as currently we have not implemented the ability for NPCs to transition between those states.
 
+An idle NPC can be made to flee. Once they are 'standing' they will return to their 'preferred position' (where they were spanwed) by using a nav mesh destination.
+
 ### Roaming
 Roaming NPCs will move around their allowed zone, seeting random navmesh destinations within their 'destination bounds'.
 Eventually I would like to add the ability for them to randomly sit or lie down for a bit between roams.
