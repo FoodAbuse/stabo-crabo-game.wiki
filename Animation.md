@@ -2,7 +2,7 @@
 This is the process that I (Zac) used to successfully get the NPC animations into Unity after the previous attempts were unsuccessful.
 1. select the human_base geometry and execute: 'Edit > Delete by Type > Non Deformer History'
    * For models with multiple mesh objects, you probably need to select the root and then: 'Select > Hierarchy' beforehand
-1. Select the CTRLS root, and the human_base geometry and: 'Select > Hierarchy'
+1. Select 'model:geo' and 'model1:rig' (the roots of everything)
 1. Shift LMB to over all the keyframes involved in the animation to select them
 1. Go 'File > Export Selection'
    * Export as FBX
